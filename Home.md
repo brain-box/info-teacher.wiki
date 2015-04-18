@@ -22,6 +22,7 @@ Welcome to the info-teacher wiki!
 採用無し
 青森県
 岩手県
+静岡県
 滋賀県
 
 
