@@ -25,11 +25,6 @@ Welcome to the info-teacher wiki!
 静岡県
 滋賀県
 
-
-
-
-
-
 #2015(平成27)年度
 
 教育委員会	| 採用予定数	| 受験者数	| 1次合格者数	| 最終合格者	| 競争率
@@ -43,7 +38,7 @@ Welcome to the info-teacher wiki!
 副免許必要|
 福島県(PDF)|	|	13|	2|	1|	|
 埼玉県(PDF)|	|	47|	6|	2|	23.5
-千葉県・千葉市(PDF)|	|	12|	5|	1|	
+千葉県・千葉市([PDF](https://web.archive.org/web/20140422193424/http://www.pref.chiba.lg.jp/kyouiku/syokuin/ninyo/h27/documents/jissiyouko.pdf)|	|	12|	5|	1|	
 東京都(PDF)|	|	85|	13|	4|	21.3
 神奈川県(PDF)|	5|	44|	15|	6|	|
 富山県(PDF)|	|	|	|	|	|
