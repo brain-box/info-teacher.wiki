@@ -67,7 +67,7 @@ Welcome to the info-teacher wiki!
 副免許必要|
 福島県(PDF)|	|	10|	2|	1|	10.0
 埼玉県(PDF)|	|	60|	12|	4|	15.0
-千葉県・千葉市(PDF)|	|	21|	6|	2|	10.5
+千葉県・千葉市( [PDF](https://web.archive.org/web/20130717084727/http://www.pref.chiba.lg.jp/kyouiku/syokuin/ninyo/h26/documents/jissiyoukou2.pdf) )|	|	21|	6|	2|	10.5
 東京都(PDF)|	|	63|	28|	10|	6.3
 神奈川県(PDF)|	5|	51|	18|	6|	8.5
 長野県(PDF)|	|				
