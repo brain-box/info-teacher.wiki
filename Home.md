@@ -21,6 +21,7 @@ Welcome to the info-teacher wiki!
 山口県（数学・理科・家庭）|	|	|	|	|	|
 
 情報の免許状で加点
+茨城県
 新潟県
 
 採用無し
