@@ -48,6 +48,7 @@ Welcome to the info-teacher wiki!
 滋賀県
 島根県
 徳島県
+愛媛県
 福岡県
 佐賀県
 長崎県
