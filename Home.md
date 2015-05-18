@@ -47,6 +47,7 @@ Welcome to the info-teacher wiki!
 福井県
 滋賀県
 島根県
+徳島県
 福岡県
 佐賀県
 長崎県
