@@ -42,6 +42,7 @@ Welcome to the info-teacher wiki!
 岐阜県
 福井県
 滋賀県
+島根県
 大分県
 
 #2015(平成27)年度
