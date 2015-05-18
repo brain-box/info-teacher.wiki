@@ -33,6 +33,7 @@ Welcome to the info-teacher wiki!
 岩手県
 秋田県
 山形県
+宮城県
 静岡県
 山梨県
 岐阜県
