@@ -10,6 +10,7 @@ Welcome to the info-teacher wiki!
 副免許不要|
 三重県|	|	|	|	|	|
 大阪府|	|	|	|	|	|
+岡山県|	1名|	|	|	|	|
 広島県・広島市|	|	|	|	|	|
 沖縄県|	|	|	|	|	
 副免許必要|
@@ -39,6 +40,7 @@ Welcome to the info-teacher wiki!
 静岡県
 山梨県
 岐阜県
+福井県
 滋賀県
 大分県
 
