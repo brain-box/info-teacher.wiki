@@ -26,6 +26,7 @@ Welcome to the info-teacher wiki!
 新潟県
 
 採用無し
+北海道
 青森県
 岩手県
 静岡県
