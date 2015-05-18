@@ -43,6 +43,7 @@ Welcome to the info-teacher wiki!
 静岡県
 山梨県
 岐阜県
+和歌山県
 福井県
 滋賀県
 島根県
