@@ -31,6 +31,7 @@ Welcome to the info-teacher wiki!
 北海道
 青森県
 岩手県
+秋田県
 山形県
 静岡県
 山梨県
