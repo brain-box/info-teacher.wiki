@@ -33,6 +33,7 @@ Welcome to the info-teacher wiki!
 岩手県
 山形県
 静岡県
+山梨県
 滋賀県
 
 #2015(平成27)年度
