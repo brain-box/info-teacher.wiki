@@ -35,6 +35,7 @@ Welcome to the info-teacher wiki!
 山形県
 宮城県
 栃木県
+群馬県
 静岡県
 山梨県
 岐阜県
