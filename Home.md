@@ -45,6 +45,7 @@ Welcome to the info-teacher wiki!
 島根県
 福岡県
 佐賀県
+長崎県
 大分県
 
 #2015(平成27)年度
