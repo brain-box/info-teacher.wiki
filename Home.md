@@ -49,6 +49,7 @@ Welcome to the info-teacher wiki!
 福井県
 滋賀県
 島根県
+鳥取県
 徳島県
 愛媛県
 香川県
