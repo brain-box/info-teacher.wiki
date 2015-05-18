@@ -27,6 +27,7 @@ Welcome to the info-teacher wiki!
 情報の採用はないが，情報の免許状で加点
 茨城県
 新潟県
+鹿児島県
 
 採用無し
 北海道
@@ -47,6 +48,9 @@ Welcome to the info-teacher wiki!
 佐賀県
 長崎県
 大分県
+宮崎県
+熊本県
+
 
 #2015(平成27)年度
 
