@@ -34,6 +34,7 @@ Welcome to the info-teacher wiki!
 秋田県
 山形県
 宮城県
+栃木県
 静岡県
 山梨県
 岐阜県
