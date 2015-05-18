@@ -37,6 +37,7 @@ Welcome to the info-teacher wiki!
 山梨県
 岐阜県
 滋賀県
+大分県
 
 #2015(平成27)年度
 
